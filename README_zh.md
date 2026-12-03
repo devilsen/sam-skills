@@ -13,6 +13,14 @@ AI Skill分享
   将 `skills/vps-proxy-deploy/SKILL.md` 的内容复制到 `~/.claude/skills/` 目录下即可使用。
 
 
+## Codex Skill
+
+- [workspace-ui-refactor](./skills/workspace-ui-refactor/SKILL.md)
+
+  沿真实任务走查重构现有工作台和后台页面，统一界面规范，并对照验收。
+
+  将整个 `skills/workspace-ui-refactor/` 目录复制到 `~/.codex/skills/workspace-ui-refactor/`。
+
 ## OpenClaw Skill
 
 - multi-account-config

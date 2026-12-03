@@ -14,6 +14,14 @@ Skills share for Ai Agent
   Copy the contents of `skills/vps-proxy-deploy/SKILL.md` into your `~/.claude/skills/` directory to use.
 
 
+## Codex Skill
+
+- [workspace-ui-refactor](./skills/workspace-ui-refactor/SKILL.md)
+
+  Refactor existing workspaces and admin interfaces through task walkthroughs, shared UI patterns, and side-by-side verification.
+
+  Copy the entire `skills/workspace-ui-refactor/` directory to `~/.codex/skills/workspace-ui-refactor/`.
+
 ## OpenClaw Skill
 
 - multi-account-config
