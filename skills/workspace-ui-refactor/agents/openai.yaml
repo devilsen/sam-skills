@@ -1,0 +1,4 @@
+interface:
+  display_name: "业务系统 UI 重构"
+  short_description: "扫描业务与设计令牌，用六阶段可视化二选一定稿，交付公共组件库并逐页验收"
+  default_prompt: "用 $workspace-ui-refactor 从全局功能扫描开始重构这个系统。生成 token 草案，用 Artifact 逐阶段展示两款方案，等我选定后再推进，最后交付公共组件库与逐页验收记录。"
